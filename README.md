@@ -1,6 +1,6 @@
 # Task Goblin
 
-A delightfully unhinged, browser-based daily task manager with a 24-hour timeline, draggable and resizable tasks, automatic workday carry-forward, and build-verification reminders.
+A delightfully unhinged, browser-based daily task manager with a 24-hour timeline, draggable and resizable tasks, automatic workday carry-forward, build-verification reminders, and a PR Control Tower for tracking pull-request routes, statuses, and timed follow-ups.
 
 The site is deployed from `dist/` with GitHub Pages.
 
